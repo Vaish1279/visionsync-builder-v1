@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VisionSync Builder</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- LEFT PANEL -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            VS
+            <span>VisionSync Builder</span>
+        </div>
+
+        <div class="section-title">
+            Color Themes
+        </div>
+
+        <div class="theme-buttons">
+
+            <button class="theme-btn blue"
+            onclick="changeTheme('blue')">
+            Ocean Blue
+            </button>
+
+            <button class="theme-btn purple"
+            onclick="changeTheme('purple')">
+            Royal Purple
+            </button>
+
+            <button class="theme-btn green"
+            onclick="changeTheme('green')">
+            Emerald Green
+            </button>
+
+            <button class="theme-btn orange"
+            onclick="changeTheme('orange')">
+            Sunset Orange
+            </button>
+
+            <button class="theme-btn dark"
+            onclick="changeTheme('dark')">
+            Dark Modern
+            </button>
+
+        </div>
+
+        <div class="section-title">
+            Device Preview
+        </div>
+
+        <div class="device-buttons">
+
+            <button onclick="changeDevice('desktop')">
+                🖥 Desktop
+            </button>
+
+            <button onclick="changeDevice('android')">
+                📱 Android
+            </button>
+
+            <button onclick="changeDevice('iphone')">
+                🍎 iPhone
+            </button>
+
+        </div>
+
+        <div class="section-title">
+            Components
+        </div>
+
+        <div class="component-list">
+
+            <label>
+                <input type="checkbox"
+                checked
+                onchange="toggleComponent('navbar')">
+                Navbar
+            </label>
+
+            <label>
+                <input type="checkbox"
+                checked
+                onchange="toggleComponent('hero')">
+                Hero Section
+            </label>
+
+            <label>
+                <input type="checkbox"
+                checked
+                onchange="toggleComponent('cards')">
+                Cards
+            </label>
+
+            <label>
+                <input type="checkbox"
+                checked
+                onchange="toggleComponent('footer')">
+                Footer
+            </label>
+
+        </div>
+
+    </aside>
+
+    <!-- CENTER PREVIEW -->
+
+    <main class="preview-area">
+
+        <h2>
+            Live Preview
+        </h2>
+
+        <div id="preview-frame"
+        class="desktop-view">
+
+            <div id="navbar"
+            class="preview-navbar">
+
+                VisionSync
+
+            </div>
+
+            <div id="hero"
+            class="preview-hero">
+
+                <h1>
+                    Build Faster
+                </h1>
+
+                <p>
+                    Consistent UI Design System
+                </p>
+
+            </div>
+
+            <div id="cards"
+            class="preview-cards">
+
+                <div class="card">
+                    Card 1
+                </div>
+
+                <div class="card">
+                    Card 2
+                </div>
+
+                <div class="card">
+                    Card 3
+                </div>
+
+            </div>
+
+            <div id="footer"
+            class="preview-footer">
+
+                © VisionSync
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- RIGHT PANEL -->
+
+    <aside class="code-panel">
+
+        <div class="code-header">
+
+            <h3>
+                Generated Code
+            </h3>
+
+            <button onclick="copyCode()">
+                Copy
+            </button>
+
+        </div>
+
+        <pre id="generatedCode">
+
+&lt;nav&gt;
+ VisionSync
+&lt;/nav&gt;
+
+&lt;section&gt;
+ Hero Section
+&lt;/section&gt;
+
+        </pre>
+
+    </aside>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

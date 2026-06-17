@@ -1,0 +1,342 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+:root{
+    --primary:#2563eb;
+    --secondary:#60a5fa;
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#ffffff;
+    --muted:#94a3b8;
+}
+
+body{
+    background:linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #111827
+    );
+    min-height:100vh;
+    color:var(--text);
+}
+
+/* ====================
+   MAIN LAYOUT
+==================== */
+
+.container{
+    display:grid;
+    grid-template-columns:
+    280px
+    1fr
+    350px;
+
+    min-height:100vh;
+}
+
+/* ====================
+   SIDEBAR
+==================== */
+
+.sidebar{
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(20px);
+
+    border-right:
+    1px solid rgba(255,255,255,.08);
+
+    padding:30px 20px;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:800;
+    color:var(--primary);
+
+    margin-bottom:40px;
+}
+
+.logo span{
+    display:block;
+    font-size:.9rem;
+    color:var(--muted);
+    margin-top:5px;
+}
+
+.section-title{
+    margin:25px 0 15px;
+    font-size:.95rem;
+    font-weight:600;
+    color:var(--muted);
+}
+
+/* ====================
+   BUTTONS
+==================== */
+
+.theme-buttons,
+.device-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.theme-btn,
+.device-buttons button{
+
+    border:none;
+
+    padding:12px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    color:white;
+
+    transition:.3s;
+}
+
+.theme-btn:hover,
+.device-buttons button:hover{
+    transform:translateX(5px);
+}
+
+.blue{
+    background:#2563eb;
+}
+
+.purple{
+    background:#7c3aed;
+}
+
+.green{
+    background:#16a34a;
+}
+
+.orange{
+    background:#ea580c;
+}
+
+.dark{
+    background:#334155;
+}
+
+/* ====================
+   COMPONENTS
+==================== */
+
+.component-list{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+.component-list label{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    cursor:pointer;
+}
+
+/* ====================
+   PREVIEW
+==================== */
+
+.preview-area{
+    padding:30px;
+    text-align:center;
+}
+
+.preview-area h2{
+    margin-bottom:25px;
+}
+
+/* ====================
+   FRAME
+==================== */
+
+#preview-frame{
+
+    margin:auto;
+
+    background:white;
+
+    color:black;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s ease;
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.3);
+}
+
+/* Desktop */
+
+.desktop-view{
+    width:900px;
+    height:650px;
+}
+
+/* Android */
+
+.android-view{
+    width:360px;
+    height:700px;
+    border:8px solid #111;
+}
+
+/* iPhone */
+
+.iphone-view{
+    width:390px;
+    height:780px;
+    border:10px solid #000;
+    border-radius:40px;
+}
+
+/* ====================
+   PREVIEW COMPONENTS
+==================== */
+
+.preview-navbar{
+    background:var(--primary);
+    color:white;
+    padding:20px;
+    font-weight:700;
+}
+
+.preview-hero{
+    padding:60px 20px;
+}
+
+.preview-hero h1{
+    font-size:2rem;
+}
+
+.preview-hero p{
+    margin-top:10px;
+    color:#555;
+}
+
+.preview-cards{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    padding:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:180px;
+    padding:25px;
+    border-radius:12px;
+    background:#f1f5f9;
+}
+
+.preview-footer{
+    background:#e2e8f0;
+    padding:20px;
+    margin-top:20px;
+}
+
+/* ====================
+   CODE PANEL
+==================== */
+
+.code-panel{
+
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(20px);
+
+    border-left:
+    1px solid rgba(255,255,255,.08);
+
+    padding:25px;
+}
+
+.code-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:20px;
+}
+
+.code-header button{
+
+    border:none;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:10px 16px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+pre{
+    background:#020617;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    color:#38bdf8;
+
+    min-height:500px;
+
+    overflow:auto;
+
+    line-height:1.8;
+}
+
+/* ====================
+   RESPONSIVE
+==================== */
+
+@media(max-width:1200px){
+
+    .container{
+
+        grid-template-columns:
+        1fr;
+
+    }
+
+    .sidebar,
+    .code-panel{
+        width:100%;
+    }
+
+    .desktop-view{
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .preview-area{
+        padding:15px;
+    }
+
+    .desktop-view{
+        width:100%;
+        height:auto;
+    }
+
+}
